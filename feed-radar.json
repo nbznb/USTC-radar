@@ -1,58 +1,102 @@
 {
-  "generatedAt": "2026-11-28T14:58:51.026Z",
+  "generatedAt": "2026-11-29T14:58:54.632Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513507.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513721.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
-      "url": "https://www.qbitai.com/2026/11/513507.html",
-      "publishedAt": "2026-11-28T12:53:02.000Z",
-      "excerpt": "这还只是热身",
-      "content": "这还只是热身"
+      "title": "腾讯AI赛马：WorkBuddy已立",
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513484.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513695.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "最新：黎曼猜想证明通过独立验证！",
-      "url": "https://www.qbitai.com/2026/11/513484.html",
-      "publishedAt": "2026-11-28T12:42:37.000Z",
-      "excerpt": "六种检查全通过",
-      "content": "六种检查全通过"
+      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513463.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513654.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "url": "https://www.qbitai.com/2026/11/513463.html",
-      "publishedAt": "2026-11-28T12:25:48.000Z",
-      "excerpt": "为了证明黎曼猜想，他已经准备了十几年",
-      "content": "为了证明黎曼猜想，他已经准备了十几年"
+      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "publishedAt": "2026-11-29T04:53:48.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513428.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513642.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "publishedAt": "2026-11-28T05:54:46.000Z",
-      "excerpt": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "content": "这种大模型现做的即时交互工具，能不能来一波知识付费？"
+      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状 ACL’26",
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "publishedAt": "2026-11-29T04:23:23.000Z",
+      "excerpt": "让安全训练持续获得新的挑战与反馈",
+      "content": "让安全训练持续获得新的挑战与反馈"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513627.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "publishedAt": "2026-11-29T04:20:03.000Z",
+      "excerpt": "怕是要被Claude给搅黄了",
+      "content": "怕是要被Claude给搅黄了"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513611.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "publishedAt": "2026-11-29T03:30:12.000Z",
+      "excerpt": "马斯克：亟需反内鬼机制",
+      "content": "马斯克：亟需反内鬼机制"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513577.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "200亿美元…史上最贵AI自媒体",
+      "url": "https://www.qbitai.com/2026/11/513577.html",
+      "publishedAt": "2026-11-28T14:38:56.000Z",
+      "excerpt": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+      "content": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513555.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+      "url": "https://www.qbitai.com/2026/11/513555.html",
+      "publishedAt": "2026-11-28T14:29:15.000Z",
+      "excerpt": "这两天转投Gemini的有福了！",
+      "content": "这两天转投Gemini的有福了！"
     }
   ],
   "stats": {
-    "totalItems": 4,
+    "totalItems": 8,
     "byCategory": {
       "campus_notices": 0,
       "community": 0,
-      "tech_news": 4
+      "tech_news": 8
     }
   }
 }
