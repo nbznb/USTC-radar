@@ -1,100 +1,111 @@
 {
-  "generatedAt": "2026-11-29T14:58:54.632Z",
+  "generatedAt": "2026-11-30T18:15:12.725Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513721.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513962.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "腾讯AI赛马：WorkBuddy已立",
-      "url": "https://www.qbitai.com/2026/11/513721.html",
-      "publishedAt": "2026-11-29T06:48:54.000Z",
+      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+      "url": "https://www.qbitai.com/2026/11/513962.html",
+      "publishedAt": "2026-11-30T14:43:33.000Z",
+      "excerpt": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
+      "content": "11月28日，WISE2026商业之王大会在北京亦庄收官。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513919.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+      "url": "https://www.qbitai.com/2026/11/513919.html",
+      "publishedAt": "2026-11-30T08:52:41.000Z",
       "excerpt": "",
       "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513695.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513915.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
-      "url": "https://www.qbitai.com/2026/11/513695.html",
-      "publishedAt": "2026-11-29T06:37:47.000Z",
+      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+      "url": "https://www.qbitai.com/2026/11/513915.html",
+      "publishedAt": "2026-11-30T08:37:57.000Z",
+      "excerpt": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+      "content": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513878.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+      "url": "https://www.qbitai.com/2026/11/513878.html",
+      "publishedAt": "2026-11-30T07:57:12.000Z",
+      "excerpt": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+      "content": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513872.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+      "url": "https://www.qbitai.com/2026/11/513872.html",
+      "publishedAt": "2026-11-30T07:03:30.000Z",
+      "excerpt": "加速布局国产化推理服务新赛道",
+      "content": "加速布局国产化推理服务新赛道"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513865.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+      "url": "https://www.qbitai.com/2026/11/513865.html",
+      "publishedAt": "2026-11-30T06:34:16.000Z",
+      "excerpt": "无须传统仿真器或真机，练好后直接部署",
+      "content": "无须传统仿真器或真机，练好后直接部署"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513838.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "马斯克围观“Claude攻破RSA”，反转了",
+      "url": "https://www.qbitai.com/2026/11/513838.html",
+      "publishedAt": "2026-11-30T06:06:27.000Z",
+      "excerpt": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+      "content": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/11/513824.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "publishedAt": "2026-11-30T03:49:14.000Z",
+      "excerpt": "AI在数学领域开无双了……",
+      "content": "AI在数学领域开无双了……"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "中国科学技术大学统一身份认证",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
       "excerpt": "",
       "content": ""
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513654.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
-      "url": "https://www.qbitai.com/2026/11/513654.html",
-      "publishedAt": "2026-11-29T04:53:48.000Z",
-      "excerpt": "",
-      "content": ""
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513642.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状 ACL’26",
-      "url": "https://www.qbitai.com/2026/11/513642.html",
-      "publishedAt": "2026-11-29T04:23:23.000Z",
-      "excerpt": "让安全训练持续获得新的挑战与反馈",
-      "content": "让安全训练持续获得新的挑战与反馈"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513627.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
-      "url": "https://www.qbitai.com/2026/11/513627.html",
-      "publishedAt": "2026-11-29T04:20:03.000Z",
-      "excerpt": "怕是要被Claude给搅黄了",
-      "content": "怕是要被Claude给搅黄了"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513611.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "url": "https://www.qbitai.com/2026/11/513611.html",
-      "publishedAt": "2026-11-29T03:30:12.000Z",
-      "excerpt": "马斯克：亟需反内鬼机制",
-      "content": "马斯克：亟需反内鬼机制"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513577.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "publishedAt": "2026-11-28T14:38:56.000Z",
-      "excerpt": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
-      "content": "这可能是有史以来，ROI（投资回报率）最高的个人博客。"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513555.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
-      "url": "https://www.qbitai.com/2026/11/513555.html",
-      "publishedAt": "2026-11-28T14:29:15.000Z",
-      "excerpt": "这两天转投Gemini的有福了！",
-      "content": "这两天转投Gemini的有福了！"
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 9,
     "byCategory": {
-      "campus_notices": 0,
+      "campus_notices": 1,
       "community": 0,
       "tech_news": 8
     }
