@@ -1,111 +1,100 @@
 {
-  "generatedAt": "2026-11-30T18:15:12.725Z",
+  "generatedAt": "2026-12-02T01:04:59.817Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513962.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514312.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
-      "url": "https://www.qbitai.com/2026/11/513962.html",
-      "publishedAt": "2026-11-30T14:43:33.000Z",
-      "excerpt": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
-      "content": "11月28日，WISE2026商业之王大会在北京亦庄收官。"
+      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+      "url": "https://www.qbitai.com/2026/12/514312.html",
+      "publishedAt": "2026-12-01T15:03:19.000Z",
+      "excerpt": "“造车不是主要瓶颈了”",
+      "content": "“造车不是主要瓶颈了”"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513919.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514272.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
-      "url": "https://www.qbitai.com/2026/11/513919.html",
-      "publishedAt": "2026-11-30T08:52:41.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "publishedAt": "2026-12-01T13:33:08.000Z",
+      "excerpt": "技术红利正在向建模之外的制作链条扩散。",
+      "content": "技术红利正在向建模之外的制作链条扩散。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513915.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514239.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
-      "url": "https://www.qbitai.com/2026/11/513915.html",
-      "publishedAt": "2026-11-30T08:37:57.000Z",
-      "excerpt": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
-      "content": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。"
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "publishedAt": "2026-12-01T10:30:08.000Z",
+      "excerpt": "车上做决定和车下改模型，可以沿着同一条记录往回查",
+      "content": "车上做决定和车下改模型，可以沿着同一条记录往回查"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513878.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514193.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
-      "url": "https://www.qbitai.com/2026/11/513878.html",
-      "publishedAt": "2026-11-30T07:57:12.000Z",
-      "excerpt": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
-      "content": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。"
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "publishedAt": "2026-12-01T09:39:13.000Z",
+      "excerpt": "用更少的Token，兑现更强的智能。",
+      "content": "用更少的Token，兑现更强的智能。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513872.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514133.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-      "url": "https://www.qbitai.com/2026/11/513872.html",
-      "publishedAt": "2026-11-30T07:03:30.000Z",
-      "excerpt": "加速布局国产化推理服务新赛道",
-      "content": "加速布局国产化推理服务新赛道"
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "publishedAt": "2026-12-01T09:25:58.000Z",
+      "excerpt": "梗图、论文、CAD工程图全能重绘，还能拆开改",
+      "content": "梗图、论文、CAD工程图全能重绘，还能拆开改"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513865.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514127.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
-      "url": "https://www.qbitai.com/2026/11/513865.html",
-      "publishedAt": "2026-11-30T06:34:16.000Z",
-      "excerpt": "无须传统仿真器或真机，练好后直接部署",
-      "content": "无须传统仿真器或真机，练好后直接部署"
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "publishedAt": "2026-12-01T05:02:59.000Z",
+      "excerpt": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
+      "content": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513838.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514115.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "马斯克围观“Claude攻破RSA”，反转了",
-      "url": "https://www.qbitai.com/2026/11/513838.html",
-      "publishedAt": "2026-11-30T06:06:27.000Z",
-      "excerpt": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
-      "content": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴"
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publishedAt": "2026-12-01T04:01:15.000Z",
+      "excerpt": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
+      "content": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/11/513824.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514071.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
-      "url": "https://www.qbitai.com/2026/11/513824.html",
-      "publishedAt": "2026-11-30T03:49:14.000Z",
-      "excerpt": "AI在数学领域开无双了……",
-      "content": "AI在数学领域开无双了……"
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "中国科学技术大学统一身份认证",
-      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "publishedAt": "2026-12-01T03:45:57.000Z",
+      "excerpt": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
+      "content": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
     }
   ],
   "stats": {
-    "totalItems": 9,
+    "totalItems": 8,
     "byCategory": {
-      "campus_notices": 1,
+      "campus_notices": 0,
       "community": 0,
       "tech_news": 8
     }
