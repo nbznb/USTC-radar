@@ -1,102 +1,69 @@
 {
-  "generatedAt": "2026-12-02T01:04:59.817Z",
+  "generatedAt": "2026-12-03T06:07:42.148Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514312.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514404.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
-      "url": "https://www.qbitai.com/2026/12/514312.html",
-      "publishedAt": "2026-12-01T15:03:19.000Z",
-      "excerpt": "“造车不是主要瓶颈了”",
-      "content": "“造车不是主要瓶颈了”"
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publishedAt": "2026-12-02T06:22:10.000Z",
+      "excerpt": "万亿参数，2200 Token/s",
+      "content": "万亿参数，2200 Token/s"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514272.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514400.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
-      "url": "https://www.qbitai.com/2026/12/514272.html",
-      "publishedAt": "2026-12-01T13:33:08.000Z",
-      "excerpt": "技术红利正在向建模之外的制作链条扩散。",
-      "content": "技术红利正在向建模之外的制作链条扩散。"
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "publishedAt": "2026-12-02T06:04:44.000Z",
+      "excerpt": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+      "content": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514239.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514391.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "publishedAt": "2026-12-01T10:30:08.000Z",
-      "excerpt": "车上做决定和车下改模型，可以沿着同一条记录往回查",
-      "content": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "publishedAt": "2026-12-02T03:17:08.000Z",
+      "excerpt": "12月9日，锁定MEET2027智能未来大会",
+      "content": "12月9日，锁定MEET2027智能未来大会"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514193.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514369.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "publishedAt": "2026-12-01T09:39:13.000Z",
-      "excerpt": "用更少的Token，兑现更强的智能。",
-      "content": "用更少的Token，兑现更强的智能。"
+      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+      "url": "https://www.qbitai.com/2026/12/514369.html",
+      "publishedAt": "2026-12-02T02:10:47.000Z",
+      "excerpt": "李斌：蔚来在国内还有翻倍空间",
+      "content": "李斌：蔚来在国内还有翻倍空间"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514133.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514331.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
-      "url": "https://www.qbitai.com/2026/12/514133.html",
-      "publishedAt": "2026-12-01T09:25:58.000Z",
-      "excerpt": "梗图、论文、CAD工程图全能重绘，还能拆开改",
-      "content": "梗图、论文、CAD工程图全能重绘，还能拆开改"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514127.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
-      "publishedAt": "2026-12-01T05:02:59.000Z",
-      "excerpt": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划",
-      "content": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514115.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "publishedAt": "2026-12-01T04:01:15.000Z",
-      "excerpt": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题",
-      "content": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514071.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
-      "url": "https://www.qbitai.com/2026/12/514071.html",
-      "publishedAt": "2026-12-01T03:45:57.000Z",
-      "excerpt": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场",
-      "content": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publishedAt": "2026-12-02T00:05:16.000Z",
+      "excerpt": "明年要把72颗Rubin送进太空",
+      "content": "明年要把72颗Rubin送进太空"
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 5,
     "byCategory": {
       "campus_notices": 0,
       "community": 0,
-      "tech_news": 8
+      "tech_news": 5
     }
   }
 }
