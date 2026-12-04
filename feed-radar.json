@@ -1,69 +1,102 @@
 {
-  "generatedAt": "2026-12-03T06:07:42.148Z",
+  "generatedAt": "2026-12-04T14:15:45.903Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514404.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515018.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "publishedAt": "2026-12-02T06:22:10.000Z",
-      "excerpt": "万亿参数，2200 Token/s",
-      "content": "万亿参数，2200 Token/s"
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "publishedAt": "2026-12-04T06:37:47.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514400.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514978.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "publishedAt": "2026-12-02T06:04:44.000Z",
-      "excerpt": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
-      "content": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publishedAt": "2026-12-04T06:30:35.000Z",
+      "excerpt": "全组共用一个AI同事，超丝滑！",
+      "content": "全组共用一个AI同事，超丝滑！"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514391.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514970.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "publishedAt": "2026-12-02T03:17:08.000Z",
-      "excerpt": "12月9日，锁定MEET2027智能未来大会",
-      "content": "12月9日，锁定MEET2027智能未来大会"
+      "title": "SuperLink 2026 千位一线投资人齐聚北京，链接创投生态新机遇",
+      "url": "https://www.qbitai.com/2026/12/514970.html",
+      "publishedAt": "2026-12-04T06:29:50.000Z",
+      "excerpt": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+      "content": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514369.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514935.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "publishedAt": "2026-12-02T02:10:47.000Z",
-      "excerpt": "李斌：蔚来在国内还有翻倍空间",
-      "content": "李斌：蔚来在国内还有翻倍空间"
+      "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+      "url": "https://www.qbitai.com/2026/12/514935.html",
+      "publishedAt": "2026-12-04T06:24:02.000Z",
+      "excerpt": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+      "content": "2026企业家博鳌论坛系列活动在海南博鳌举行"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/514331.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514932.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "publishedAt": "2026-12-02T00:05:16.000Z",
-      "excerpt": "明年要把72颗Rubin送进太空",
-      "content": "明年要把72颗Rubin送进太空"
+      "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+      "url": "https://www.qbitai.com/2026/12/514932.html",
+      "publishedAt": "2026-12-04T06:17:48.000Z",
+      "excerpt": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+      "content": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514926.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "AICon 北京 2026 开幕在即 当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+      "url": "https://www.qbitai.com/2026/12/514926.html",
+      "publishedAt": "2026-12-04T03:57:24.000Z",
+      "excerpt": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+      "content": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514914.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+      "url": "https://www.qbitai.com/2026/12/514914.html",
+      "publishedAt": "2026-12-04T03:23:36.000Z",
+      "excerpt": "许华哲创业最新交卷",
+      "content": "许华哲创业最新交卷"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/514888.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "publishedAt": "2026-12-04T01:39:44.000Z",
+      "excerpt": "让认知与“感知行动”高效协作",
+      "content": "让认知与“感知行动”高效协作"
     }
   ],
   "stats": {
-    "totalItems": 5,
+    "totalItems": 8,
     "byCategory": {
       "campus_notices": 0,
       "community": 0,
-      "tech_news": 5
+      "tech_news": 8
     }
   }
 }
