@@ -1,102 +1,58 @@
 {
-  "generatedAt": "2026-12-05T15:09:13.244Z",
+  "generatedAt": "2026-12-06T15:10:12.949Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515552.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515599.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
-      "url": "https://www.qbitai.com/2026/12/515552.html",
-      "publishedAt": "2026-12-05T09:22:59.000Z",
-      "excerpt": "循环放进编码器，真的更有用吗？",
-      "content": "循环放进编码器，真的更有用吗？"
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "publishedAt": "2026-12-06T04:13:24.000Z",
+      "excerpt": "Agent框架也有苦涩的教训",
+      "content": "Agent框架也有苦涩的教训"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515539.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515585.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
-      "url": "https://www.qbitai.com/2026/12/515539.html",
-      "publishedAt": "2026-12-05T09:19:34.000Z",
-      "excerpt": "Anthropic公开历代Claude训练底牌",
-      "content": "Anthropic公开历代Claude训练底牌"
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "publishedAt": "2026-12-06T04:01:42.000Z",
+      "excerpt": "皮衣换成了夹克，没变的是面临的危机。",
+      "content": "皮衣换成了夹克，没变的是面临的危机。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515519.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
-      "url": "https://www.qbitai.com/2026/12/515519.html",
-      "publishedAt": "2026-12-05T09:13:19.000Z",
-      "excerpt": "1999年，Agent就得有记忆了",
-      "content": "1999年，Agent就得有记忆了"
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26157.htm",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "关于“习近平新时代中国特色社会主义思想”系列讲座之刘红运教授报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26157.htm",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实...",
+      "content": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实..."
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515507.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
-      "url": "https://www.qbitai.com/2026/12/515507.html",
-      "publishedAt": "2026-12-05T09:05:18.000Z",
-      "excerpt": "两条技术路线，寻找四维空间的反例",
-      "content": "两条技术路线，寻找四维空间的反例"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515458.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
-      "url": "https://www.qbitai.com/2026/12/515458.html",
-      "publishedAt": "2026-12-05T07:43:14.000Z",
-      "excerpt": "MiniCPM5-15B-A2.5B，了解一下~",
-      "content": "MiniCPM5-15B-A2.5B，了解一下~"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515422.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "最新研究：失眠怕不是缺维D了",
-      "url": "https://www.qbitai.com/2026/12/515422.html",
-      "publishedAt": "2026-12-05T05:18:55.000Z",
-      "excerpt": "想睡个好觉，原来咱还得关心下维D补的够不够。",
-      "content": "想睡个好觉，原来咱还得关心下维D补的够不够。"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515393.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "url": "https://www.qbitai.com/2026/12/515393.html",
-      "publishedAt": "2026-12-05T05:16:43.000Z",
-      "excerpt": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
-      "content": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515122.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
-      "url": "https://www.qbitai.com/2026/12/515122.html",
-      "publishedAt": "2026-12-05T05:13:53.000Z",
-      "excerpt": "机器的身体可以被丢进火炉，但本事得留下来。",
-      "content": "机器的身体可以被丢进火炉，但本事得留下来。"
+      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "中国科学技术大学统一身份认证",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "",
+      "content": ""
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 4,
     "byCategory": {
-      "campus_notices": 0,
+      "campus_notices": 2,
       "community": 0,
-      "tech_news": 8
+      "tech_news": 2
     }
   }
 }
