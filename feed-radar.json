@@ -1,58 +1,124 @@
 {
-  "generatedAt": "2026-12-06T15:10:12.949Z",
+  "generatedAt": "2026-12-07T18:21:06.924Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515599.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515849.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
-      "url": "https://www.qbitai.com/2026/12/515599.html",
-      "publishedAt": "2026-12-06T04:13:24.000Z",
-      "excerpt": "Agent框架也有苦涩的教训",
-      "content": "Agent框架也有苦涩的教训"
+      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+      "url": "https://www.qbitai.com/2026/12/515849.html",
+      "publishedAt": "2026-12-07T10:21:18.000Z",
+      "excerpt": "20万用户验证、覆盖29省招录库",
+      "content": "20万用户验证、覆盖29省招录库"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515585.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515845.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
-      "url": "https://www.qbitai.com/2026/12/515585.html",
-      "publishedAt": "2026-12-06T04:01:42.000Z",
-      "excerpt": "皮衣换成了夹克，没变的是面临的危机。",
-      "content": "皮衣换成了夹克，没变的是面临的危机。"
+      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+      "url": "https://www.qbitai.com/2026/12/515845.html",
+      "publishedAt": "2026-12-07T09:22:45.000Z",
+      "excerpt": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+      "content": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM"
     },
     {
-      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26157.htm",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515814.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "评测，正在成为端侧AI的“最后一公里”",
+      "url": "https://www.qbitai.com/2026/12/515814.html",
+      "publishedAt": "2026-12-07T08:03:39.000Z",
+      "excerpt": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+      "content": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515803.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+      "url": "https://www.qbitai.com/2026/12/515803.html",
+      "publishedAt": "2026-12-07T07:47:59.000Z",
+      "excerpt": "算力基础设施发展迎来基于RSI的第三次跃迁",
+      "content": "算力基础设施发展迎来基于RSI的第三次跃迁"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515731.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "就在周三！MEET2027就要来了！",
+      "url": "https://www.qbitai.com/2026/12/515731.html",
+      "publishedAt": "2026-12-07T07:26:50.000Z",
+      "excerpt": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+      "content": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515753.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "publishedAt": "2026-12-07T07:21:56.000Z",
+      "excerpt": "还有福利可以领取",
+      "content": "还有福利可以领取"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515687.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "url": "https://www.qbitai.com/2026/12/515687.html",
+      "publishedAt": "2026-12-07T06:21:22.000Z",
+      "excerpt": "奥特曼：我根本没派活",
+      "content": "奥特曼：我根本没派活"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515669.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "publishedAt": "2026-12-07T04:55:49.000Z",
+      "excerpt": "模型、数据、训练框架都开源了",
+      "content": "模型、数据、训练框架都开源了"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26224.htm",
       "sourceId": "ustc-notices",
       "sourceName": "中国科大通知公告",
       "category": "campus_notices",
-      "title": "关于“习近平新时代中国特色社会主义思想”系列讲座之刘红运教授报告会的通知",
-      "url": "https://www.ustc.edu.cn/info/1360/26157.htm",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "excerpt": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实...",
-      "content": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实..."
+      "title": "关于举办“王淦昌大讲堂”之王生研究员报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26224.htm",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日",
+      "content": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日"
     },
     {
-      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "中国科学技术大学统一身份认证",
-      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "excerpt": "",
-      "content": ""
+      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97178.htm",
+      "sourceId": "ustc-news",
+      "sourceName": "中国科大新闻网",
+      "category": "community",
+      "title": "中国科大在离子阱中展示类时安鲁效应",
+      "url": "https://news.ustc.edu.cn/info/1055/97178.htm",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "中国科学技术大学自旋磁共振实验室林毅恒教授团队与杭州师范大学田泽华副教授合作，在安鲁效应（Unruh effect）的实验验证上取得重要进展。研究团队在国际上首次利用单个离子作为探测器实现了类时安鲁效应（timelike Unruh effect），演示了探测器-场相互作用的动力学过程以及系统最终达到理论预期温度的热平衡的现象。该研究结果于11月30日以“Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion Sy...",
+      "content": "中国科学技术大学自旋磁共振实验室林毅恒教授团队与杭州师范大学田泽华副教授合作，在安鲁效应（Unruh effect）的实验验证上取得重要进展。研究团队在国际上首次利用单个离子作为探测器实现了类时安鲁效应（timelike Unruh effect），演示了探测器-场相互作用的动力学过程以及系统最终达到理论预期温度的热平衡的现象。该研究结果于11月30日以“Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion Sy..."
     }
   ],
   "stats": {
-    "totalItems": 4,
+    "totalItems": 10,
     "byCategory": {
-      "campus_notices": 2,
-      "community": 0,
-      "tech_news": 2
+      "campus_notices": 1,
+      "community": 1,
+      "tech_news": 8
     }
   }
 }
