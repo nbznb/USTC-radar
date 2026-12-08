@@ -1,124 +1,105 @@
 {
-  "generatedAt": "2026-12-07T18:21:06.924Z",
+  "generatedAt": "2026-12-08T17:36:00.246Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515849.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516051.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
-      "url": "https://www.qbitai.com/2026/12/515849.html",
-      "publishedAt": "2026-12-07T10:21:18.000Z",
-      "excerpt": "20万用户验证、覆盖29省招录库",
-      "content": "20万用户验证、覆盖29省招录库"
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publishedAt": "2026-12-08T15:42:49.000Z",
+      "excerpt": "把中国智算实战经验带向全球",
+      "content": "把中国智算实战经验带向全球"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515845.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516032.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
-      "url": "https://www.qbitai.com/2026/12/515845.html",
-      "publishedAt": "2026-12-07T09:22:45.000Z",
-      "excerpt": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
-      "content": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM"
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publishedAt": "2026-12-08T15:31:18.000Z",
+      "excerpt": "站到人与AI第一次交换意图的入口",
+      "content": "站到人与AI第一次交换意图的入口"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515814.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515992.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "评测，正在成为端侧AI的“最后一公里”",
-      "url": "https://www.qbitai.com/2026/12/515814.html",
-      "publishedAt": "2026-12-07T08:03:39.000Z",
-      "excerpt": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
-      "content": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
+      "title": "倒计时1天！明天一起MEET2027！",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "publishedAt": "2026-12-08T10:33:26.000Z",
+      "excerpt": "就在明天，不见不散！",
+      "content": "就在明天，不见不散！"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515803.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515980.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
-      "url": "https://www.qbitai.com/2026/12/515803.html",
-      "publishedAt": "2026-12-07T07:47:59.000Z",
-      "excerpt": "算力基础设施发展迎来基于RSI的第三次跃迁",
-      "content": "算力基础设施发展迎来基于RSI的第三次跃迁"
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "publishedAt": "2026-12-08T08:12:21.000Z",
+      "excerpt": "守护从终端到边缘的核心数据资产",
+      "content": "守护从终端到边缘的核心数据资产"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515731.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515954.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "就在周三！MEET2027就要来了！",
-      "url": "https://www.qbitai.com/2026/12/515731.html",
-      "publishedAt": "2026-12-07T07:26:50.000Z",
-      "excerpt": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
-      "content": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！"
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "publishedAt": "2026-12-08T05:59:40.000Z",
+      "excerpt": "87美元搓出复杂3D大作",
+      "content": "87美元搓出复杂3D大作"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515753.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515936.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
-      "url": "https://www.qbitai.com/2026/12/515753.html",
-      "publishedAt": "2026-12-07T07:21:56.000Z",
-      "excerpt": "还有福利可以领取",
-      "content": "还有福利可以领取"
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "publishedAt": "2026-12-08T02:58:28.000Z",
+      "excerpt": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+      "content": "光合智能物理 AI 引擎，重构算力基础设施“确定性”"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515687.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515917.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
-      "url": "https://www.qbitai.com/2026/12/515687.html",
-      "publishedAt": "2026-12-07T06:21:22.000Z",
-      "excerpt": "奥特曼：我根本没派活",
-      "content": "奥特曼：我根本没派活"
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "publishedAt": "2026-12-08T02:51:50.000Z",
+      "excerpt": "45秒直出、70个全模态参考",
+      "content": "45秒直出、70个全模态参考"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/515669.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/515914.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
-      "url": "https://www.qbitai.com/2026/12/515669.html",
-      "publishedAt": "2026-12-07T04:55:49.000Z",
-      "excerpt": "模型、数据、训练框架都开源了",
-      "content": "模型、数据、训练框架都开源了"
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26224.htm",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "关于举办“王淦昌大讲堂”之王生研究员报告会的通知",
-      "url": "https://www.ustc.edu.cn/info/1360/26224.htm",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "excerpt": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日",
-      "content": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日"
-    },
-    {
-      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97178.htm",
-      "sourceId": "ustc-news",
-      "sourceName": "中国科大新闻网",
-      "category": "community",
-      "title": "中国科大在离子阱中展示类时安鲁效应",
-      "url": "https://news.ustc.edu.cn/info/1055/97178.htm",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "excerpt": "中国科学技术大学自旋磁共振实验室林毅恒教授团队与杭州师范大学田泽华副教授合作，在安鲁效应（Unruh effect）的实验验证上取得重要进展。研究团队在国际上首次利用单个离子作为探测器实现了类时安鲁效应（timelike Unruh effect），演示了探测器-场相互作用的动力学过程以及系统最终达到理论预期温度的热平衡的现象。该研究结果于11月30日以“Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion Sy...",
-      "content": "中国科学技术大学自旋磁共振实验室林毅恒教授团队与杭州师范大学田泽华副教授合作，在安鲁效应（Unruh effect）的实验验证上取得重要进展。研究团队在国际上首次利用单个离子作为探测器实现了类时安鲁效应（timelike Unruh effect），演示了探测器-场相互作用的动力学过程以及系统最终达到理论预期温度的热平衡的现象。该研究结果于11月30日以“Experimental Demonstration of the Timelike Unruh Effect with a Trapped-Ion Sy..."
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "publishedAt": "2026-12-08T02:50:12.000Z",
+      "excerpt": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+      "content": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
     }
   ],
   "stats": {
-    "totalItems": 10,
+    "totalItems": 8,
     "byCategory": {
-      "campus_notices": 1,
-      "community": 1,
+      "campus_notices": 0,
+      "community": 0,
       "tech_news": 8
     }
-  }
+  },
+  "errors": [
+    "中国科大通知公告: fetch failed"
+  ]
 }
