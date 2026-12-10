@@ -1,122 +1,100 @@
 {
-  "generatedAt": "2026-12-09T19:54:40.002Z",
+  "generatedAt": "2026-12-10T21:55:18.506Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516225.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516410.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
-      "url": "https://www.qbitai.com/2026/12/516225.html",
-      "publishedAt": "2026-12-09T15:49:30.000Z",
-      "excerpt": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。",
-      "content": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。这也暴露了物理AI竞争的另一面：算法再强，硬件上的功课也省不了。"
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "publishedAt": "2026-12-10T10:39:10.000Z",
+      "excerpt": "激辩Agent时代",
+      "content": "激辩Agent时代"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516214.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516403.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
-      "url": "https://www.qbitai.com/2026/12/516214.html",
-      "publishedAt": "2026-12-09T15:22:15.000Z",
-      "excerpt": "白菜价满血MiniMax H3",
-      "content": "白菜价满血MiniMax H3"
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "publishedAt": "2026-12-10T09:09:23.000Z",
+      "excerpt": "奖金和新股票也暂停了",
+      "content": "奖金和新股票也暂停了"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516191.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516393.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "AI4S升温，传统超算与智算需要深度融合 太初元碁@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/516191.html",
-      "publishedAt": "2026-12-09T10:24:25.000Z",
-      "excerpt": "技术闭环始终取决于核心业务场景。",
-      "content": "技术闭环始终取决于核心业务场景。"
+      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516393.html",
+      "publishedAt": "2026-12-10T08:54:39.000Z",
+      "excerpt": "触觉训练数据暴涨近10倍",
+      "content": "触觉训练数据暴涨近10倍"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516185.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516330.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
-      "url": "https://www.qbitai.com/2026/12/516185.html",
-      "publishedAt": "2026-12-09T10:02:40.000Z",
-      "excerpt": "构建智能的前沿，以及用智能去构建的前沿",
-      "content": "构建智能的前沿，以及用智能去构建的前沿"
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "publishedAt": "2026-12-10T07:23:45.000Z",
+      "excerpt": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+      "content": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516163.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516326.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
-      "url": "https://www.qbitai.com/2026/12/516163.html",
-      "publishedAt": "2026-12-09T09:56:30.000Z",
-      "excerpt": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
-      "content": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。"
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "publishedAt": "2026-12-10T07:10:13.000Z",
+      "excerpt": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+      "content": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516148.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516318.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
-      "url": "https://www.qbitai.com/2026/12/516148.html",
-      "publishedAt": "2026-12-09T09:03:07.000Z",
-      "excerpt": "全球大模型代码能力强弱分化明显",
-      "content": "全球大模型代码能力强弱分化明显"
+      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+      "url": "https://www.qbitai.com/2026/12/516318.html",
+      "publishedAt": "2026-12-10T06:13:21.000Z",
+      "excerpt": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+      "content": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516144.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516312.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
-      "url": "https://www.qbitai.com/2026/12/516144.html",
-      "publishedAt": "2026-12-09T08:49:09.000Z",
-      "excerpt": "代码能力专项TOP10 国模仅剩MiniMax M4",
-      "content": "代码能力专项TOP10 国模仅剩MiniMax M4"
+      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+      "url": "https://www.qbitai.com/2026/12/516312.html",
+      "publishedAt": "2026-12-10T06:07:23.000Z",
+      "excerpt": "一句话，说给全世界听。",
+      "content": "一句话，说给全世界听。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516116.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516244.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
-      "url": "https://www.qbitai.com/2026/12/516116.html",
-      "publishedAt": "2026-12-09T08:26:20.000Z",
-      "excerpt": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
-      "content": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中"
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26244.htm",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "关于举办中国科学技术大学2026",
-      "url": "https://www.ustc.edu.cn/info/1360/26244.htm",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "excerpt": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf...",
-      "content": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf..."
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "中国科学技术大学统一身份认证",
-      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "publishedAt": "2026-12-10T03:56:41.000Z",
+      "excerpt": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+      "content": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
     }
   ],
   "stats": {
-    "totalItems": 10,
+    "totalItems": 8,
     "byCategory": {
-      "campus_notices": 2,
+      "campus_notices": 0,
       "community": 0,
       "tech_news": 8
     }
