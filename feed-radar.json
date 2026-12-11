@@ -1,94 +1,94 @@
 {
-  "generatedAt": "2026-12-10T21:55:18.506Z",
+  "generatedAt": "2026-12-11T22:48:20.759Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516410.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516661.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
-      "url": "https://www.qbitai.com/2026/12/516410.html",
-      "publishedAt": "2026-12-10T10:39:10.000Z",
-      "excerpt": "激辩Agent时代",
-      "content": "激辩Agent时代"
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "publishedAt": "2026-12-11T14:12:47.000Z",
+      "excerpt": "两款语音模型，一并放送",
+      "content": "两款语音模型，一并放送"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516403.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516571.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
-      "url": "https://www.qbitai.com/2026/12/516403.html",
-      "publishedAt": "2026-12-10T09:09:23.000Z",
-      "excerpt": "奖金和新股票也暂停了",
-      "content": "奖金和新股票也暂停了"
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publishedAt": "2026-12-11T13:53:48.000Z",
+      "excerpt": "SenseNova Realita",
+      "content": "SenseNova Realita"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516393.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516558.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
-      "url": "https://www.qbitai.com/2026/12/516393.html",
-      "publishedAt": "2026-12-10T08:54:39.000Z",
-      "excerpt": "触觉训练数据暴涨近10倍",
-      "content": "触觉训练数据暴涨近10倍"
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "publishedAt": "2026-12-11T10:59:39.000Z",
+      "excerpt": "“部分前沿研究能力超出预期”",
+      "content": "“部分前沿研究能力超出预期”"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516330.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516554.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
-      "url": "https://www.qbitai.com/2026/12/516330.html",
-      "publishedAt": "2026-12-10T07:23:45.000Z",
-      "excerpt": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
-      "content": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办"
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "publishedAt": "2026-12-11T08:36:54.000Z",
+      "excerpt": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+      "content": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516326.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516549.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
-      "url": "https://www.qbitai.com/2026/12/516326.html",
-      "publishedAt": "2026-12-10T07:10:13.000Z",
-      "excerpt": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
-      "content": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组"
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "publishedAt": "2026-12-11T08:31:46.000Z",
+      "excerpt": "攻坚整机推理、端云协同与内生安全三道关",
+      "content": "攻坚整机推理、端云协同与内生安全三道关"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516318.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516523.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
-      "url": "https://www.qbitai.com/2026/12/516318.html",
-      "publishedAt": "2026-12-10T06:13:21.000Z",
-      "excerpt": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
-      "content": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "publishedAt": "2026-12-11T05:29:48.000Z",
+      "excerpt": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+      "content": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516312.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516515.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
-      "url": "https://www.qbitai.com/2026/12/516312.html",
-      "publishedAt": "2026-12-10T06:07:23.000Z",
-      "excerpt": "一句话，说给全世界听。",
-      "content": "一句话，说给全世界听。"
+      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+      "url": "https://www.qbitai.com/2026/12/516515.html",
+      "publishedAt": "2026-12-11T02:50:22.000Z",
+      "excerpt": "接入1.5万插件",
+      "content": "接入1.5万插件"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516244.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516501.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "url": "https://www.qbitai.com/2026/12/516244.html",
-      "publishedAt": "2026-12-10T03:56:41.000Z",
-      "excerpt": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
-      "content": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "publishedAt": "2026-12-11T02:35:21.000Z",
+      "excerpt": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+      "content": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
     }
   ],
   "stats": {
