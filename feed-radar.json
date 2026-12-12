@@ -1,102 +1,58 @@
 {
-  "generatedAt": "2026-12-11T22:48:20.759Z",
+  "generatedAt": "2026-12-12T21:29:51.764Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516661.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516721.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
-      "publishedAt": "2026-12-11T14:12:47.000Z",
-      "excerpt": "两款语音模型，一并放送",
-      "content": "两款语音模型，一并放送"
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publishedAt": "2026-12-12T06:51:10.000Z",
+      "excerpt": "纯代码Coding出有声视频",
+      "content": "纯代码Coding出有声视频"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516571.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516713.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "publishedAt": "2026-12-11T13:53:48.000Z",
-      "excerpt": "SenseNova Realita",
-      "content": "SenseNova Realita"
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publishedAt": "2026-12-12T04:21:43.000Z",
+      "excerpt": "机器人必须及时应对变化",
+      "content": "机器人必须及时应对变化"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516558.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516705.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "publishedAt": "2026-12-11T10:59:39.000Z",
-      "excerpt": "“部分前沿研究能力超出预期”",
-      "content": "“部分前沿研究能力超出预期”"
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "publishedAt": "2026-12-12T02:52:20.000Z",
+      "excerpt": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+      "content": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516554.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/516677.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "publishedAt": "2026-12-11T08:36:54.000Z",
-      "excerpt": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
-      "content": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516549.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "publishedAt": "2026-12-11T08:31:46.000Z",
-      "excerpt": "攻坚整机推理、端云协同与内生安全三道关",
-      "content": "攻坚整机推理、端云协同与内生安全三道关"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516523.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "刚刚，OpenAI被曝解散了数学团队",
-      "url": "https://www.qbitai.com/2026/12/516523.html",
-      "publishedAt": "2026-12-11T05:29:48.000Z",
-      "excerpt": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
-      "content": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516515.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "url": "https://www.qbitai.com/2026/12/516515.html",
-      "publishedAt": "2026-12-11T02:50:22.000Z",
-      "excerpt": "接入1.5万插件",
-      "content": "接入1.5万插件"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/516501.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "publishedAt": "2026-12-11T02:35:21.000Z",
-      "excerpt": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
-      "content": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域"
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publishedAt": "2026-12-12T02:40:24.000Z",
+      "excerpt": "把自家生态整闭环了…",
+      "content": "把自家生态整闭环了…"
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 4,
     "byCategory": {
       "campus_notices": 0,
       "community": 0,
-      "tech_news": 8
+      "tech_news": 4
     }
   }
 }
