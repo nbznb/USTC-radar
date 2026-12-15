@@ -1,16 +1,124 @@
 {
-  "generatedAt": "2026-12-13T20:51:37.385Z",
+  "generatedAt": "2026-12-15T00:22:51.849Z",
   "lookbackHours": 72,
-  "items": [],
-  "stats": {
-    "totalItems": 0,
-    "byCategory": {
-      "campus_notices": 0,
-      "community": 0,
-      "tech_news": 0
+  "items": [
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517230.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publishedAt": "2026-12-14T08:29:25.000Z",
+      "excerpt": "调库侠的尽头是手搓算子",
+      "content": "调库侠的尽头是手搓算子"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517224.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "publishedAt": "2026-12-14T07:38:20.000Z",
+      "excerpt": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。",
+      "content": "12月14日，B站「build in bilibili·AI创造公开赛」第二赛季公布首期入围黑马榜。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517194.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单 MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "publishedAt": "2026-12-14T07:28:29.000Z",
+      "excerpt": "“智效比”是模型落地的关键",
+      "content": "“智效比”是模型落地的关键"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517193.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "publishedAt": "2026-12-14T07:27:50.000Z",
+      "excerpt": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资",
+      "content": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517161.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "publishedAt": "2026-12-14T07:20:58.000Z",
+      "excerpt": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。",
+      "content": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517135.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517135.html",
+      "publishedAt": "2026-12-14T07:10:12.000Z",
+      "excerpt": "Infra要从GPU Maxxing转向Token Maxxing",
+      "content": "Infra要从GPU Maxxing转向Token Maxxing"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517110.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "刚刚，TRAE上线Agent Team：打工人的三省六部",
+      "url": "https://www.qbitai.com/2026/12/517110.html",
+      "publishedAt": "2026-12-14T06:40:07.000Z",
+      "excerpt": "告别Session牢笼",
+      "content": "告别Session牢笼"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517059.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "华为托举，玛莎拉蒂借“尊界”重新豪华",
+      "url": "https://www.qbitai.com/2026/12/517059.html",
+      "publishedAt": "2026-12-14T06:10:51.000Z",
+      "excerpt": "新车国内直接挂“尊界”标",
+      "content": "新车国内直接挂“尊界”标"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26157.htm",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "关于“习近平新时代中国特色社会主义思想”系列讲座之刘红运教授报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26157.htm",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实...",
+      "content": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实..."
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "中国科学技术大学统一身份认证",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "",
+      "content": ""
     }
-  },
-  "errors": [
-    "量子位: fetch failed"
-  ]
+  ],
+  "stats": {
+    "totalItems": 10,
+    "byCategory": {
+      "campus_notices": 2,
+      "community": 0,
+      "tech_news": 8
+    }
+  }
 }
