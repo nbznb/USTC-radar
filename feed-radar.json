@@ -1,17 +1,102 @@
 {
-  "generatedAt": "2026-12-16T16:39:16.664Z",
+  "generatedAt": "2026-12-17T12:18:20.201Z",
   "lookbackHours": 72,
-  "items": [],
+  "items": [
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517567.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "publishedAt": "2026-12-16T10:43:47.000Z",
+      "excerpt": "用上了5年前的芯片",
+      "content": "用上了5年前的芯片"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517585.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "publishedAt": "2026-12-16T10:42:32.000Z",
+      "excerpt": "早4个月的RabbitVis：能拆122层，还省一半钱",
+      "content": "早4个月的RabbitVis：能拆122层，还省一半钱"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517538.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "publishedAt": "2026-12-16T09:43:28.000Z",
+      "excerpt": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+      "content": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517531.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "publishedAt": "2026-12-16T07:33:27.000Z",
+      "excerpt": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+      "content": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517527.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "publishedAt": "2026-12-16T07:17:20.000Z",
+      "excerpt": "多场景交互AI硬件解决方案发布",
+      "content": "多场景交互AI硬件解决方案发布"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517519.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "publishedAt": "2026-12-16T01:45:06.000Z",
+      "excerpt": "怎么开的？没准你也能自己搓一个",
+      "content": "怎么开的？没准你也能自己搓一个"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517511.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+      "url": "https://www.qbitai.com/2026/12/517511.html",
+      "publishedAt": "2026-12-16T01:18:27.000Z",
+      "excerpt": "“每瓦吞吐量就是收入。”",
+      "content": "“每瓦吞吐量就是收入。”"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517503.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度   MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517503.html",
+      "publishedAt": "2026-12-16T00:30:35.000Z",
+      "excerpt": "重塑算力分配",
+      "content": "重塑算力分配"
+    }
+  ],
   "stats": {
-    "totalItems": 0,
+    "totalItems": 8,
     "byCategory": {
       "campus_notices": 0,
       "community": 0,
-      "tech_news": 0
+      "tech_news": 8
     }
-  },
-  "errors": [
-    "中国科大通知公告 detail: https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162 (fetch failed)",
-    "中国科大新闻网: fetch failed"
-  ]
+  }
 }
