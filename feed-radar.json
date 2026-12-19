@@ -1,124 +1,36 @@
 {
-  "generatedAt": "2026-12-18T11:56:22.909Z",
+  "generatedAt": "2026-12-19T11:27:00.764Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517873.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517984.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
-      "url": "https://www.qbitai.com/2026/12/517873.html",
-      "publishedAt": "2026-12-18T09:38:37.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+      "url": "https://www.qbitai.com/2026/12/517984.html",
+      "publishedAt": "2026-12-18T14:40:25.000Z",
+      "excerpt": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+      "content": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517876.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/517972.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "对话陈安妮：搞破产了都要做仿生Agent",
-      "url": "https://www.qbitai.com/2026/12/517876.html",
-      "publishedAt": "2026-12-18T09:38:27.000Z",
-      "excerpt": "Livo要做仿生大脑。",
-      "content": "Livo要做仿生大脑。"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517864.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "publishedAt": "2026-12-18T09:32:41.000Z",
-      "excerpt": "还是算力的问题",
-      "content": "还是算力的问题"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517852.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
-      "url": "https://www.qbitai.com/2026/12/517852.html",
-      "publishedAt": "2026-12-18T00:55:23.000Z",
-      "excerpt": "还能兼容92号汽油",
-      "content": "还能兼容92号汽油"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517829.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
-      "url": "https://www.qbitai.com/2026/12/517829.html",
-      "publishedAt": "2026-12-17T11:50:19.000Z",
-      "excerpt": "跨本体跨任务零样本泛化",
-      "content": "跨本体跨任务零样本泛化"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517821.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
-      "url": "https://www.qbitai.com/2026/12/517821.html",
-      "publishedAt": "2026-12-17T11:48:44.000Z",
-      "excerpt": "24小时AI自主科研系统，完全开源",
-      "content": "24小时AI自主科研系统，完全开源"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517805.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
-      "url": "https://www.qbitai.com/2026/12/517805.html",
-      "publishedAt": "2026-12-17T10:54:26.000Z",
-      "excerpt": "国产算力生态迎来新变量",
-      "content": "国产算力生态迎来新变量"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/517786.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "publishedAt": "2026-12-17T10:00:11.000Z",
-      "excerpt": "威云创达以空间智能与异构算力底座支撑物理AI落地",
-      "content": "威云创达以空间智能与异构算力底座支撑物理AI落地"
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26244.htm",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "关于举办中国科学技术大学2026",
-      "url": "https://www.ustc.edu.cn/info/1360/26244.htm",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "excerpt": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf...",
-      "content": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf..."
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "中国科学技术大学统一身份认证",
-      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+      "url": "https://www.qbitai.com/2026/12/517972.html",
+      "publishedAt": "2026-12-18T13:33:17.000Z",
+      "excerpt": "大Bench理论是对的",
+      "content": "大Bench理论是对的"
     }
   ],
   "stats": {
-    "totalItems": 10,
+    "totalItems": 2,
     "byCategory": {
-      "campus_notices": 2,
+      "campus_notices": 0,
       "community": 0,
-      "tech_news": 8
+      "tech_news": 2
     }
   }
 }
