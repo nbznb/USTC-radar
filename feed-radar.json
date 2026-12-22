@@ -1,113 +1,105 @@
 {
-  "generatedAt": "2026-12-21T14:07:55.268Z",
+  "generatedAt": "2026-12-22T13:25:53.105Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26311",
-      "sourceId": "ustc-notices",
-      "sourceName": "中国科大通知公告",
-      "category": "campus_notices",
-      "title": "中国科学技术大学统一身份认证",
-      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26311",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518834.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "publishedAt": "2026-12-22T11:40:54.000Z",
+      "excerpt": "WALL-B具身通用模型撑起复杂任务",
+      "content": "WALL-B具身通用模型撑起复杂任务"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518830.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
+      "publishedAt": "2026-12-22T09:50:34.000Z",
+      "excerpt": "纯电续航1100km",
+      "content": "纯电续航1100km"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518786.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+      "url": "https://www.qbitai.com/2026/12/518786.html",
+      "publishedAt": "2026-12-22T06:31:15.000Z",
+      "excerpt": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+      "content": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518770.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "5系报价跌破23万？！宝马降价降出热搜了",
+      "url": "https://www.qbitai.com/2026/12/518770.html",
+      "publishedAt": "2026-12-22T06:18:37.000Z",
+      "excerpt": "宝马紧急回应",
+      "content": "宝马紧急回应"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518764.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "publishedAt": "2026-12-22T05:49:31.000Z",
+      "excerpt": "Token 用得起，也用得放心",
+      "content": "Token 用得起，也用得放心"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518752.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "publishedAt": "2026-12-22T05:18:11.000Z",
+      "excerpt": "本来只是查个小漏洞，结果一路追到了1996年",
+      "content": "本来只是查个小漏洞，结果一路追到了1996年"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518730.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "publishedAt": "2026-12-22T05:02:17.000Z",
+      "excerpt": "奥特曼&达里奥专属小情歌笑拉了",
+      "content": "奥特曼&达里奥专属小情歌笑拉了"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518713.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
+      "url": "https://www.qbitai.com/2026/12/518713.html",
+      "publishedAt": "2026-12-22T03:41:04.000Z",
       "excerpt": "",
       "content": ""
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518200.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "端侧AI“撞线前夜”已至   面壁姚远@MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518200.html",
-      "publishedAt": "2026-12-20T13:21:15.000Z",
-      "excerpt": "模型与硬件的协同边界，正在被重新定义",
-      "content": "模型与硬件的协同边界，正在被重新定义"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518186.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
-      "url": "https://www.qbitai.com/2026/12/518186.html",
-      "publishedAt": "2026-12-20T13:10:09.000Z",
-      "excerpt": "从算得更少转向硬件代价最小",
-      "content": "从算得更少转向硬件代价最小"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518072.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
-      "url": "https://www.qbitai.com/2026/12/518072.html",
-      "publishedAt": "2026-12-20T12:53:41.000Z",
-      "excerpt": "俄罗斯方块专治顶级AI",
-      "content": "俄罗斯方块专治顶级AI"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518024.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
-      "url": "https://www.qbitai.com/2026/12/518024.html",
-      "publishedAt": "2026-12-20T12:47:42.000Z",
-      "excerpt": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
-      "content": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518027.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践 MEET2027",
-      "url": "https://www.qbitai.com/2026/12/518027.html",
-      "publishedAt": "2026-12-20T09:23:58.000Z",
-      "excerpt": "科学大模型正在突破人类感知极限",
-      "content": "科学大模型正在突破人类感知极限"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518025.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
-      "url": "https://www.qbitai.com/2026/12/518025.html",
-      "publishedAt": "2026-12-20T09:19:59.000Z",
-      "excerpt": "一方客厅养一方机器人，专治买完吃灰",
-      "content": "一方客厅养一方机器人，专治买完吃灰"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518022.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
-      "url": "https://www.qbitai.com/2026/12/518022.html",
-      "publishedAt": "2026-12-20T07:11:46.000Z",
-      "excerpt": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！",
-      "content": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！！"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518015.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
-      "url": "https://www.qbitai.com/2026/12/518015.html",
-      "publishedAt": "2026-12-20T07:04:25.000Z",
-      "excerpt": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
-      "content": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。"
     }
   ],
   "stats": {
-    "totalItems": 9,
+    "totalItems": 8,
     "byCategory": {
-      "campus_notices": 1,
+      "campus_notices": 0,
       "community": 0,
       "tech_news": 8
     }
-  }
+  },
+  "errors": [
+    "中国科大通知公告: fetch failed"
+  ]
 }
