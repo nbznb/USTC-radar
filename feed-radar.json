@@ -1,105 +1,146 @@
 {
-  "generatedAt": "2026-12-22T13:25:53.105Z",
+  "generatedAt": "2026-12-23T13:01:54.539Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518834.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519067.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
-      "url": "https://www.qbitai.com/2026/12/518834.html",
-      "publishedAt": "2026-12-22T11:40:54.000Z",
-      "excerpt": "WALL-B具身通用模型撑起复杂任务",
-      "content": "WALL-B具身通用模型撑起复杂任务"
+      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+      "url": "https://www.qbitai.com/2026/12/519067.html",
+      "publishedAt": "2026-12-23T10:32:35.000Z",
+      "excerpt": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+      "content": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518830.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519046.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "腾势Z9S预售，迪迪虾也要上车了",
-      "url": "https://www.qbitai.com/2026/12/518830.html",
-      "publishedAt": "2026-12-22T09:50:34.000Z",
-      "excerpt": "纯电续航1100km",
-      "content": "纯电续航1100km"
+      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "url": "https://www.qbitai.com/2026/12/519046.html",
+      "publishedAt": "2026-12-23T06:35:16.000Z",
+      "excerpt": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "content": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518786.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519021.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
-      "url": "https://www.qbitai.com/2026/12/518786.html",
-      "publishedAt": "2026-12-22T06:31:15.000Z",
-      "excerpt": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
-      "content": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据"
+      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "publishedAt": "2026-12-23T05:52:33.000Z",
+      "excerpt": "李开复2027最新AI认知分享。",
+      "content": "李开复2027最新AI认知分享。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518770.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518985.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "5系报价跌破23万？！宝马降价降出热搜了",
-      "url": "https://www.qbitai.com/2026/12/518770.html",
-      "publishedAt": "2026-12-22T06:18:37.000Z",
-      "excerpt": "宝马紧急回应",
-      "content": "宝马紧急回应"
+      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "publishedAt": "2026-12-23T05:39:19.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518764.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518952.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测",
-      "url": "https://www.qbitai.com/2026/12/518764.html",
-      "publishedAt": "2026-12-22T05:49:31.000Z",
-      "excerpt": "Token 用得起，也用得放心",
-      "content": "Token 用得起，也用得放心"
+      "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "publishedAt": "2026-12-23T05:21:23.000Z",
+      "excerpt": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+      "content": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518752.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518946.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！",
-      "url": "https://www.qbitai.com/2026/12/518752.html",
-      "publishedAt": "2026-12-22T05:18:11.000Z",
-      "excerpt": "本来只是查个小漏洞，结果一路追到了1996年",
-      "content": "本来只是查个小漏洞，结果一路追到了1996年"
+      "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "publishedAt": "2026-12-23T04:53:46.000Z",
+      "excerpt": "虚拟细胞研发的新药正式进入人体试验阶段。",
+      "content": "虚拟细胞研发的新药正式进入人体试验阶段。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518730.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518942.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
-      "url": "https://www.qbitai.com/2026/12/518730.html",
-      "publishedAt": "2026-12-22T05:02:17.000Z",
-      "excerpt": "奥特曼&达里奥专属小情歌笑拉了",
-      "content": "奥特曼&达里奥专属小情歌笑拉了"
+      "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "publishedAt": "2026-12-23T04:46:10.000Z",
+      "excerpt": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+      "content": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/518713.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/518900.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "2026「节点鲲鹏榜」正式揭晓：十大榜单见证中国商业新增长",
-      "url": "https://www.qbitai.com/2026/12/518713.html",
-      "publishedAt": "2026-12-22T03:41:04.000Z",
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "publishedAt": "2026-12-23T00:07:51.000Z",
+      "excerpt": "“已经一年没手写代码了”",
+      "content": "“已经一年没手写代码了”"
+    },
+    {
+      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97367.htm",
+      "sourceId": "ustc-news",
+      "sourceName": "中国科大新闻网",
+      "category": "community",
+      "title": "“悟空”巡天：轻质量分数电荷粒子搜寻",
+      "url": "https://news.ustc.edu.cn/info/1055/97367.htm",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "近日，由“悟空”号首席科学家、中国科学技术大学常进院士领导的DAMPE科学团队在分数电荷粒子搜寻方面取得重要进展。团队利用“悟空”号十年在轨观测数据，首次对亚兆电子伏质量区间（0.2 MeV/c2至1 MeV/c2）的2/3e分数电荷粒子给出直接实验限制。该结果以“Search for Light-Mass Fractionally Charged Particles in Space with the DAMPE Experiment”为题发表在国际学术期刊《物理评论快报》上。1964年，盖尔曼与茨威格引入...",
+      "content": "近日，由“悟空”号首席科学家、中国科学技术大学常进院士领导的DAMPE科学团队在分数电荷粒子搜寻方面取得重要进展。团队利用“悟空”号十年在轨观测数据，首次对亚兆电子伏质量区间（0.2 MeV/c2至1 MeV/c2）的2/3e分数电荷粒子给出直接实验限制。该结果以“Search for Light-Mass Fractionally Charged Particles in Space with the DAMPE Experiment”为题发表在国际学术期刊《物理评论快报》上。1964年，盖尔曼与茨威格引入..."
+    },
+    {
+      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97353.htm",
+      "sourceId": "ustc-news",
+      "sourceName": "中国科大新闻网",
+      "category": "community",
+      "title": "中国科大领衔首次观测到双纵向极化Z玻色子产生过程",
+      "url": "https://news.ustc.edu.cn/info/1055/97353.htm",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "excerpt": "近期，欧洲核子研究中心（CERN）的大型强子对撞机（LHC）实验ATLAS合作组首次观测到两个Z玻色子同时处于纵向极化态的产生过程，为深入探索电弱对称性破缺机制、精确检验粒子物理标准模型提供了新的关键实验依据。中国科大ATLAS实验团队在该项研究中发挥了主导作用。相关研究成果以“编辑推荐”（Editors",
+      "content": "近期，欧洲核子研究中心（CERN）的大型强子对撞机（LHC）实验ATLAS合作组首次观测到两个Z玻色子同时处于纵向极化态的产生过程，为深入探索电弱对称性破缺机制、精确检验粒子物理标准模型提供了新的关键实验依据。中国科大ATLAS实验团队在该项研究中发挥了主导作用。相关研究成果以“编辑推荐”（Editors"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26157.htm",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "关于“习近平新时代中国特色社会主义思想”系列讲座之刘红运教授报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26157.htm",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "excerpt": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实...",
+      "content": "本系列讲座是“习近平新时代中国特色社会主义思想概论”课和“形势与政策”课的重要组成部分。本期邀请中共安徽省委党校（安徽行政学院）党的建设教研部主任刘红运教授开展专题报告。报告主题：持之以恒推进全面从严治党——学习领会党的二十届五中全会精神报告内容：一、深刻领会持之以恒推进全面从严治党的重大意义和总体要求（一）持之以恒推进全面从严治党的重大意义（二）持之以恒推进全面从严治党的总体要求二、全面落实..."
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "中国科学技术大学统一身份认证",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26155",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
       "excerpt": "",
       "content": ""
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 12,
     "byCategory": {
-      "campus_notices": 0,
-      "community": 0,
+      "campus_notices": 2,
+      "community": 2,
       "tech_news": 8
     }
-  },
-  "errors": [
-    "中国科大通知公告: fetch failed"
-  ]
+  }
 }
