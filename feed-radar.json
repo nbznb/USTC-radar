@@ -1,105 +1,113 @@
 {
-  "generatedAt": "2026-12-24T13:10:34.891Z",
+  "generatedAt": "2026-12-25T12:59:58.345Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519330.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519501.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "url": "https://www.qbitai.com/2026/12/519330.html",
-      "publishedAt": "2026-12-24T10:35:52.000Z",
-      "excerpt": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会",
-      "content": "12月23日，海信举办以“致敬电影&游戏发烧友”为主题的2027年度新品发布会"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519324.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "url": "https://www.qbitai.com/2026/12/519324.html",
-      "publishedAt": "2026-12-24T09:46:28.000Z",
-      "excerpt": "亮出中国版“AI联合科学家”",
-      "content": "亮出中国版“AI联合科学家”"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519301.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "url": "https://www.qbitai.com/2026/12/519301.html",
-      "publishedAt": "2026-12-24T09:07:01.000Z",
-      "excerpt": "开源RSI4S-Bench，实测科研Agent递归自我改进",
-      "content": "开源RSI4S-Bench，实测科研Agent递归自我改进"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519293.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "url": "https://www.qbitai.com/2026/12/519293.html",
-      "publishedAt": "2026-12-24T08:09:12.000Z",
-      "excerpt": "售价20万元一台",
-      "content": "售价20万元一台"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519147.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "Claude Code之父自曝已告别命令行",
-      "url": "https://www.qbitai.com/2026/12/519147.html",
-      "publishedAt": "2026-12-24T07:39:15.000Z",
-      "excerpt": "95%任务在云端运行",
-      "content": "95%任务在云端运行"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519232.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "url": "https://www.qbitai.com/2026/12/519232.html",
-      "publishedAt": "2026-12-24T06:59:29.000Z",
-      "excerpt": "将大语言模型领域的强化学习方法，用到机器人操作上。",
-      "content": "将大语言模型领域的强化学习方法，用到机器人操作上。"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519214.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "url": "https://www.qbitai.com/2026/12/519214.html",
-      "publishedAt": "2026-12-24T06:45:06.000Z",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.qbitai.com/2026/12/519501.html",
+      "publishedAt": "2026-12-25T07:33:54.000Z",
       "excerpt": "",
       "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519165.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519486.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-      "url": "https://www.qbitai.com/2026/12/519165.html",
-      "publishedAt": "2026-12-24T04:46:27.000Z",
-      "excerpt": "AI办公四强浮出水面。",
-      "content": "AI办公四强浮出水面。"
+      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "url": "https://www.qbitai.com/2026/12/519486.html",
+      "publishedAt": "2026-12-25T07:27:55.000Z",
+      "excerpt": "Adam之父也差点丢饭碗",
+      "content": "Adam之父也差点丢饭碗"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519467.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "url": "https://www.qbitai.com/2026/12/519467.html",
+      "publishedAt": "2026-12-25T07:24:56.000Z",
+      "excerpt": "脏数据清洗、网页开发一句话搞定",
+      "content": "脏数据清洗、网页开发一句话搞定"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519455.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "罕见，马斯克刚收购了一家德国公司",
+      "url": "https://www.qbitai.com/2026/12/519455.html",
+      "publishedAt": "2026-12-25T06:46:15.000Z",
+      "excerpt": "“需要制造制造机器的机器”",
+      "content": "“需要制造制造机器的机器”"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519436.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "publishedAt": "2026-12-25T06:04:38.000Z",
+      "excerpt": "模型、MCP、Agent三大网关合一",
+      "content": "模型、MCP、Agent三大网关合一"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519396.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "publishedAt": "2026-12-25T03:44:33.000Z",
+      "excerpt": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
+      "content": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519374.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "publishedAt": "2026-12-25T03:37:53.000Z",
+      "excerpt": "方言也没问题",
+      "content": "方言也没问题"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519354.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "publishedAt": "2026-12-25T01:13:15.000Z",
+      "excerpt": "17个Agent，自己把婚结了、娃养了",
+      "content": "17个Agent，自己把婚结了、娃养了"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26224.htm",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "关于举办“王淦昌大讲堂”之王生研究员报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26224.htm",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日",
+      "content": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日"
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 9,
     "byCategory": {
-      "campus_notices": 0,
+      "campus_notices": 1,
       "community": 0,
       "tech_news": 8
     }
-  },
-  "errors": [
-    "中国科大通知公告: fetch failed"
-  ]
+  }
 }
