@@ -1,113 +1,102 @@
 {
-  "generatedAt": "2026-12-25T12:59:58.345Z",
+  "generatedAt": "2026-12-26T12:22:04.243Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519501.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519664.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "publishedAt": "2026-12-25T07:33:54.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "让RSI告别盲目试错，openJiuwen让你的轨迹能归因、会思考",
+      "url": "https://www.qbitai.com/2026/12/519664.html",
+      "publishedAt": "2026-12-26T06:31:51.000Z",
+      "excerpt": "从精准归因到能力演进",
+      "content": "从精准归因到能力演进"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519486.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519644.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "publishedAt": "2026-12-25T07:27:55.000Z",
-      "excerpt": "Adam之父也差点丢饭碗",
-      "content": "Adam之父也差点丢饭碗"
+      "title": "“2027年AI+芯片会像Vibe Coding一样爆发”   对话北坡",
+      "url": "https://www.qbitai.com/2026/12/519644.html",
+      "publishedAt": "2026-12-26T06:25:13.000Z",
+      "excerpt": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。",
+      "content": "探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519467.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519626.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
-      "url": "https://www.qbitai.com/2026/12/519467.html",
-      "publishedAt": "2026-12-25T07:24:56.000Z",
-      "excerpt": "脏数据清洗、网页开发一句话搞定",
-      "content": "脏数据清洗、网页开发一句话搞定"
+      "title": "千次才5元！DeepSeek开放图片搜索API",
+      "url": "https://www.qbitai.com/2026/12/519626.html",
+      "publishedAt": "2026-12-26T06:14:29.000Z",
+      "excerpt": "支持以文搜图、以图搜图及局部区域搜索。",
+      "content": "支持以文搜图、以图搜图及局部区域搜索。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519455.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519593.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "罕见，马斯克刚收购了一家德国公司",
-      "url": "https://www.qbitai.com/2026/12/519455.html",
-      "publishedAt": "2026-12-25T06:46:15.000Z",
-      "excerpt": "“需要制造制造机器的机器”",
-      "content": "“需要制造制造机器的机器”"
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "publishedAt": "2026-12-26T01:57:19.000Z",
+      "excerpt": "Claude此前就被质疑故意搞砸AI研究",
+      "content": "Claude此前就被质疑故意搞砸AI研究"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519436.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519541.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "publishedAt": "2026-12-25T06:04:38.000Z",
-      "excerpt": "模型、MCP、Agent三大网关合一",
-      "content": "模型、MCP、Agent三大网关合一"
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "publishedAt": "2026-12-26T01:53:26.000Z",
+      "excerpt": "6.3 Astra薅羊毛，薅了个寂寞",
+      "content": "6.3 Astra薅羊毛，薅了个寂寞"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519396.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/519504.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
-      "publishedAt": "2026-12-25T03:44:33.000Z",
-      "excerpt": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "content": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1"
+      "title": "产业AI的下一站，是让每家企业拥有自己的智能 Agnes AI张毅泷@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/519504.html",
+      "publishedAt": "2026-12-26T01:41:15.000Z",
+      "excerpt": "产业AI走向去中心化",
+      "content": "产业AI走向去中心化"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519374.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
-      "url": "https://www.qbitai.com/2026/12/519374.html",
-      "publishedAt": "2026-12-25T03:37:53.000Z",
-      "excerpt": "方言也没问题",
-      "content": "方言也没问题"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/519354.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "publishedAt": "2026-12-25T01:13:15.000Z",
-      "excerpt": "17个Agent，自己把婚结了、娃养了",
-      "content": "17个Agent，自己把婚结了、娃养了"
-    },
-    {
-      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26224.htm",
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26244.htm",
       "sourceId": "ustc-notices",
       "sourceName": "中国科大通知公告",
       "category": "campus_notices",
-      "title": "关于举办“王淦昌大讲堂”之王生研究员报告会的通知",
-      "url": "https://www.ustc.edu.cn/info/1360/26224.htm",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "excerpt": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日",
-      "content": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日"
+      "title": "关于举办中国科学技术大学2026",
+      "url": "https://www.ustc.edu.cn/info/1360/26244.htm",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "excerpt": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf...",
+      "content": "为提升学生的数字设计与实践创新能力，教务处、校团委联合举办中国科学技术大学2026-2027年3D打印创新设计大赛，由工程科学学院、创新实践基地承办。大赛设“科学之美”和“科创生活”两个赛道，面向全校本科生，可个人报名，鼓励2至5人跨学科组队，团队可吸纳研究生。报名及创意提交截止时间为2027年1月3日23:59。报名方式、作品要求及赛程安排详见教务处网站发布的赛事通知（https://www.teach.ustc.edu.cn/notice/notice-inf..."
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "中国科学技术大学统一身份认证",
+      "url": "https://www.ustc.edu.cn/tzggcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1359&wbnewsid=26162",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "excerpt": "",
+      "content": ""
     }
   ],
   "stats": {
-    "totalItems": 9,
+    "totalItems": 8,
     "byCategory": {
-      "campus_notices": 1,
+      "campus_notices": 2,
       "community": 0,
-      "tech_news": 8
+      "tech_news": 6
     }
   }
 }
