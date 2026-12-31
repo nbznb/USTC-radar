@@ -1,105 +1,58 @@
 {
-  "generatedAt": "2026-12-30T13:37:16.460Z",
+  "generatedAt": "2026-12-31T13:51:10.702Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520127.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520277.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
-      "url": "https://www.qbitai.com/2026/12/520127.html",
-      "publishedAt": "2026-12-30T11:51:56.000Z",
-      "excerpt": "10余款新品齐发，开发者突破100万",
-      "content": "10余款新品齐发，开发者突破100万"
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "publishedAt": "2026-12-31T03:41:23.000Z",
+      "excerpt": "",
+      "content": ""
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520116.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520260.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "publishedAt": "2026-12-30T10:13:28.000Z",
-      "excerpt": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "content": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
+      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
+      "url": "https://www.qbitai.com/2026/12/520260.html",
+      "publishedAt": "2026-12-31T03:16:53.000Z",
+      "excerpt": "让前沿模型真正服务于生产",
+      "content": "让前沿模型真正服务于生产"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520106.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520243.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
-      "url": "https://www.qbitai.com/2026/12/520106.html",
-      "publishedAt": "2026-12-30T08:09:17.000Z",
-      "excerpt": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
-      "content": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0"
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "publishedAt": "2026-12-30T13:32:06.000Z",
+      "excerpt": "鸡蛋大小，5毫米精度，30米测距不衰减",
+      "content": "鸡蛋大小，5毫米精度，30米测距不衰减"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520099.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
-      "url": "https://www.qbitai.com/2026/12/520099.html",
-      "publishedAt": "2026-12-30T07:52:09.000Z",
-      "excerpt": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
-      "content": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520088.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
-      "url": "https://www.qbitai.com/2026/12/520088.html",
-      "publishedAt": "2026-12-30T06:13:28.000Z",
-      "excerpt": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
-      "content": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520085.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "publishedAt": "2026-12-30T06:06:28.000Z",
-      "excerpt": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "content": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520070.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
-      "url": "https://www.qbitai.com/2026/12/520070.html",
-      "publishedAt": "2026-12-29T09:43:52.000Z",
-      "excerpt": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
-      "content": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会"
-    },
-    {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520049.html",
-      "sourceId": "qbitai-news",
-      "sourceName": "量子位",
-      "category": "tech_news",
-      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
-      "url": "https://www.qbitai.com/2026/12/520049.html",
-      "publishedAt": "2026-12-29T09:20:50.000Z",
-      "excerpt": "连夜换上DeepSeek",
-      "content": "连夜换上DeepSeek"
+      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97447.htm",
+      "sourceId": "ustc-news",
+      "sourceName": "中国科大新闻网",
+      "category": "community",
+      "title": "中国科大发现类星体高速外流在星系尺度上“剧烈刹车”现象",
+      "url": "https://news.ustc.edu.cn/info/1055/97447.htm",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "excerpt": "近日，中国科学技术大学天文学系何志成、刘桂琳教授与南京师范大学、北京大学的研究人员合作，发现一颗遥远类星体驱动的高速气体外流在距离星系中心约一千秒差距（约3260光年）处出现明显的减速迹象。这一结果表明，距离中心黑洞数千光年的区域，可能是高速外流向寄主星系中的气体传递能量和动量的重要场所。相关成果以“Deceleration of a fast quasar outflow on kiloparsec scales”为题，于2026年12月22日在线发表于国际学...",
+      "content": "近日，中国科学技术大学天文学系何志成、刘桂琳教授与南京师范大学、北京大学的研究人员合作，发现一颗遥远类星体驱动的高速气体外流在距离星系中心约一千秒差距（约3260光年）处出现明显的减速迹象。这一结果表明，距离中心黑洞数千光年的区域，可能是高速外流向寄主星系中的气体传递能量和动量的重要场所。相关成果以“Deceleration of a fast quasar outflow on kiloparsec scales”为题，于2026年12月22日在线发表于国际学..."
     }
   ],
   "stats": {
-    "totalItems": 8,
+    "totalItems": 4,
     "byCategory": {
       "campus_notices": 0,
-      "community": 0,
-      "tech_news": 8
+      "community": 1,
+      "tech_news": 3
     }
-  },
-  "errors": [
-    "中国科大通知公告: fetch failed"
-  ]
+  }
 }
