@@ -1,58 +1,91 @@
 {
-  "generatedAt": "2026-12-31T13:51:10.702Z",
+  "generatedAt": "2027-01-01T14:27:29.260Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520277.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520408.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
-      "url": "https://www.qbitai.com/2026/12/520277.html",
-      "publishedAt": "2026-12-31T03:41:23.000Z",
-      "excerpt": "",
-      "content": ""
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "publishedAt": "2026-12-31T08:16:03.000Z",
+      "excerpt": "模型能力用于新的行业作业任务",
+      "content": "模型能力用于新的行业作业任务"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520260.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520409.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "publishedAt": "2026-12-31T03:16:53.000Z",
-      "excerpt": "让前沿模型真正服务于生产",
-      "content": "让前沿模型真正服务于生产"
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "publishedAt": "2026-12-31T08:08:17.000Z",
+      "excerpt": "「我们真是一群弱智。」",
+      "content": "「我们真是一群弱智。」"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520243.html",
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520392.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
-      "url": "https://www.qbitai.com/2026/12/520243.html",
-      "publishedAt": "2026-12-30T13:32:06.000Z",
-      "excerpt": "鸡蛋大小，5毫米精度，30米测距不衰减",
-      "content": "鸡蛋大小，5毫米精度，30米测距不衰减"
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "publishedAt": "2026-12-31T07:51:19.000Z",
+      "excerpt": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "content": "唐诗、宋词、元曲、明清小说、AI短剧。"
     },
     {
-      "id": "ustc-news:https://news.ustc.edu.cn/info/1055/97447.htm",
-      "sourceId": "ustc-news",
-      "sourceName": "中国科大新闻网",
-      "category": "community",
-      "title": "中国科大发现类星体高速外流在星系尺度上“剧烈刹车”现象",
-      "url": "https://news.ustc.edu.cn/info/1055/97447.htm",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "excerpt": "近日，中国科学技术大学天文学系何志成、刘桂琳教授与南京师范大学、北京大学的研究人员合作，发现一颗遥远类星体驱动的高速气体外流在距离星系中心约一千秒差距（约3260光年）处出现明显的减速迹象。这一结果表明，距离中心黑洞数千光年的区域，可能是高速外流向寄主星系中的气体传递能量和动量的重要场所。相关成果以“Deceleration of a fast quasar outflow on kiloparsec scales”为题，于2026年12月22日在线发表于国际学...",
-      "content": "近日，中国科学技术大学天文学系何志成、刘桂琳教授与南京师范大学、北京大学的研究人员合作，发现一颗遥远类星体驱动的高速气体外流在距离星系中心约一千秒差距（约3260光年）处出现明显的减速迹象。这一结果表明，距离中心黑洞数千光年的区域，可能是高速外流向寄主星系中的气体传递能量和动量的重要场所。相关成果以“Deceleration of a fast quasar outflow on kiloparsec scales”为题，于2026年12月22日在线发表于国际学..."
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520348.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "publishedAt": "2026-12-31T07:40:32.000Z",
+      "excerpt": "时空稀疏视觉大模型XeeAGI，面世了",
+      "content": "时空稀疏视觉大模型XeeAGI，面世了"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520322.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "publishedAt": "2026-12-31T06:30:02.000Z",
+      "excerpt": "连10后都进命题组了",
+      "content": "连10后都进命题组了"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520317.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "publishedAt": "2026-12-31T05:28:39.000Z",
+      "excerpt": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "content": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2026/12/520306.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "publishedAt": "2026-12-31T05:21:39.000Z",
+      "excerpt": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "content": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测"
     }
   ],
   "stats": {
-    "totalItems": 4,
+    "totalItems": 7,
     "byCategory": {
       "campus_notices": 0,
-      "community": 1,
-      "tech_news": 3
+      "community": 0,
+      "tech_news": 7
     }
   }
 }
