@@ -1,91 +1,113 @@
 {
-  "generatedAt": "2027-01-01T14:27:29.260Z",
+  "generatedAt": "2027-01-02T12:58:04.558Z",
   "lookbackHours": 72,
   "items": [
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520408.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520658.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "这年头具身大模型的就业面，属实有点广了啊…",
-      "url": "https://www.qbitai.com/2026/12/520408.html",
-      "publishedAt": "2026-12-31T08:16:03.000Z",
-      "excerpt": "模型能力用于新的行业作业任务",
-      "content": "模型能力用于新的行业作业任务"
+      "title": "硅谷狂生翁家翌，道歉了",
+      "url": "https://www.qbitai.com/2027/01/520658.html",
+      "publishedAt": "2027-01-02T09:33:26.000Z",
+      "excerpt": "在 OpenAI卖铲子，在 AI 圈掀桌子",
+      "content": "在 OpenAI卖铲子，在 AI 圈掀桌子"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520409.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520632.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
-      "url": "https://www.qbitai.com/2026/12/520409.html",
-      "publishedAt": "2026-12-31T08:08:17.000Z",
-      "excerpt": "「我们真是一群弱智。」",
-      "content": "「我们真是一群弱智。」"
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "publishedAt": "2027-01-01T14:33:22.000Z",
+      "excerpt": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "content": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520392.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520618.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
-      "url": "https://www.qbitai.com/2026/12/520392.html",
-      "publishedAt": "2026-12-31T07:51:19.000Z",
-      "excerpt": "唐诗、宋词、元曲、明清小说、AI短剧。",
-      "content": "唐诗、宋词、元曲、明清小说、AI短剧。"
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "publishedAt": "2027-01-01T08:24:00.000Z",
+      "excerpt": "岁月静好的数据也能训出“降临派”AI。",
+      "content": "岁月静好的数据也能训出“降临派”AI。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520348.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520603.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "清华三兄弟：Skydive还需要更本质的创新",
-      "url": "https://www.qbitai.com/2026/12/520348.html",
-      "publishedAt": "2026-12-31T07:40:32.000Z",
-      "excerpt": "时空稀疏视觉大模型XeeAGI，面世了",
-      "content": "时空稀疏视觉大模型XeeAGI，面世了"
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "publishedAt": "2027-01-01T08:22:55.000Z",
+      "excerpt": "16张卡单月抠出10万利润",
+      "content": "16张卡单月抠出10万利润"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520322.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520542.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
-      "url": "https://www.qbitai.com/2026/12/520322.html",
-      "publishedAt": "2026-12-31T06:30:02.000Z",
-      "excerpt": "连10后都进命题组了",
-      "content": "连10后都进命题组了"
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "publishedAt": "2027-01-01T07:36:24.000Z",
+      "excerpt": "刚道歉又翻车了……",
+      "content": "刚道歉又翻车了……"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520317.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520518.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
-      "url": "https://www.qbitai.com/2026/12/520317.html",
-      "publishedAt": "2026-12-31T05:28:39.000Z",
-      "excerpt": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
-      "content": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "publishedAt": "2027-01-01T07:35:00.000Z",
+      "excerpt": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "content": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。"
     },
     {
-      "id": "qbitai-news:https://www.qbitai.com/2026/12/520306.html",
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520502.html",
       "sourceId": "qbitai-news",
       "sourceName": "量子位",
       "category": "tech_news",
-      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
-      "url": "https://www.qbitai.com/2026/12/520306.html",
-      "publishedAt": "2026-12-31T05:21:39.000Z",
-      "excerpt": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
-      "content": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测"
+      "title": "中科院「返老还童」新研究：少吃三成，多个器官衰老指标改善",
+      "url": "https://www.qbitai.com/2027/01/520502.html",
+      "publishedAt": "2027-01-01T07:33:15.000Z",
+      "excerpt": "每天摄入的热量少了，身体里的什么变了？",
+      "content": "每天摄入的热量少了，身体里的什么变了？"
+    },
+    {
+      "id": "qbitai-news:https://www.qbitai.com/2027/01/520456.html",
+      "sourceId": "qbitai-news",
+      "sourceName": "量子位",
+      "category": "tech_news",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "url": "https://www.qbitai.com/2027/01/520456.html",
+      "publishedAt": "2027-01-01T07:31:09.000Z",
+      "excerpt": "Siri这下怕是真要提前退休了。",
+      "content": "Siri这下怕是真要提前退休了。"
+    },
+    {
+      "id": "ustc-notices:https://www.ustc.edu.cn/info/1360/26224.htm",
+      "sourceId": "ustc-notices",
+      "sourceName": "中国科大通知公告",
+      "category": "campus_notices",
+      "title": "关于举办“王淦昌大讲堂”之王生研究员报告会的通知",
+      "url": "https://www.ustc.edu.cn/info/1360/26224.htm",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "excerpt": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日",
+      "content": "“王淦昌大讲堂”为核科学技术学院、国家同步辐射实验室主办的系列报告会，本次大讲堂特邀中国科学院高能物理研究所党委书记王生研究员来我校做报告。报告题目：散裂中子源及中子散射应用报告时间：2026年12月12日（周六）上午9：30报告地点：东区水上报告厅欢迎全校感兴趣师生参加！核科学技术学院、国家同步辐射实验室2026年12月7日"
     }
   ],
   "stats": {
-    "totalItems": 7,
+    "totalItems": 9,
     "byCategory": {
-      "campus_notices": 0,
+      "campus_notices": 1,
       "community": 0,
-      "tech_news": 7
+      "tech_news": 8
     }
   }
 }
